@@ -6,6 +6,8 @@ readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
     "langchain-ollama>=1.2.0",
+    "langchain-openai>=1.8.11",
+    "python-dotenv>=1.2.5",
     "pyyaml>=6.0.5",
 ]
 
